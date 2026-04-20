@@ -1,0 +1,14 @@
+Grupos GIIRA y MULTIMEDIA INTERACTIVA Y ANIMACION DIGITAL 
+
+VisRoute
+
+==================================================
+
+========================s==========================
+
+Contenido:
+
+1. Ficha de Catalogación (según COLCIENCIAS y UDFJC).
+2. Manual Desarrollador
+3. Manual de Usuario
+4. Código-Fuente.zip --> código fuente
